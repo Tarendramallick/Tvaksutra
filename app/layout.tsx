@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "Tvaksutra - Ayurvedic Skincare & Haircare",
   description:
     "Discover the ancient wisdom of Ayurveda with our premium skincare and haircare products rooted in Indian botanical traditions.",
-  generator: "v0.app",
+  generator: "Tarendra-mallick.vercel.app",
 }
 
 export default function RootLayout({
